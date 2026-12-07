@@ -1,0 +1,5 @@
+sender,receiver,weightKg,priority,sourceHubId,destinationHubId
+Sai Traders,Customer One,12.5,HIGH,1,2
+"Rao, K. & Sons",Warangal Retail,250,NORMAL,1,2
+Hyderabad Pharma,Khammam Clinic,4,URGENT,1,4
+Bad Row Example,Nobody,abc,LOW,1,2

@@ -1,0 +1,12 @@
+# QA: everything comes from the environment. JWT_SECRET and ADMIN_PASSWORD are required.
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/shipment_qa}
+
+app:
+  jwt:
+    secret: ${JWT_SECRET}
+  seed:
+    enabled: true
+    demo-data: true
+    admin-password: ${ADMIN_PASSWORD}

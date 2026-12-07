@@ -1,0 +1,13 @@
+# Local development: demo data and demo logins are created on startup.
+app:
+  jwt:
+    secret: ${JWT_SECRET:dev-only-secret-key-change-me-0123456789abcdef}
+  seed:
+    enabled: true
+    demo-data: true
+    admin-password: ${ADMIN_PASSWORD:Admin@12345}
+
+logging:
+  level:
+    com.example.shipment: DEBUG
+    org.hibernate.SQL: DEBUG

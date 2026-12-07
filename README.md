@@ -4,7 +4,7 @@ A Spring Boot REST API for a logistics company that moves shipments between ware
 registers shipments, plans routes between hubs, assigns vehicles, drivers and loaders, and follows every shipment
 until it is delivered. It also covers CSV import, a daily loading manifest, and reports generated in parallel.
 
-**Stack:** Java 21 · Spring Boot 3.4 · Spring Data JPA (Hibernate) · PostgreSQL 16 · Flyway · Spring Security with JWT ·
+**Stack:** Java 17 · Spring Boot 3.4 · Spring Data JPA (Hibernate) · PostgreSQL 16 · Flyway · Spring Security with JWT ·
 springdoc OpenAPI (Swagger) · JUnit 5, Mockito, Testcontainers · Maven · Docker
 
 ---
@@ -22,7 +22,7 @@ This starts PostgreSQL and the API on http://localhost:8080 with demo data. Stop
 
 ### Option B: Local PostgreSQL + Maven
 
-Requirements: JDK 21, Maven 3.9+, PostgreSQL 14+.
+Requirements: JDK 17, Maven 3.9+, PostgreSQL 14+.
 
 ```bash
 # 1. Create the database (once)

@@ -1,0 +1,8 @@
+# Used by the integration tests (Testcontainers provides the database URL).
+app:
+  jwt:
+    secret: integration-test-secret-key-0123456789abcdef
+  seed:
+    enabled: true
+    demo-data: true
+    admin-password: Admin@12345

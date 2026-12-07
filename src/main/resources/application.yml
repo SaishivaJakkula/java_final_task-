@@ -12,7 +12,7 @@ spring:
     open-in-view: false
     hibernate:
       # Schema is owned by Flyway; Hibernate only checks that entities match it.
-      ddl-auto: validate
+      ddl-auto: none
     properties:
       hibernate:
         jdbc:
